@@ -34,7 +34,9 @@ Assistant de diagnostic des maladies de la tomate, du maïs et du cacao, de la d
 - **API et interfaces** : FastAPI, Streamlit
 - **MLOps et qualité** : MLflow, Airflow, DVC, Docker, GitHub Actions, pytest, pré-commit, Git
 - **En apprentissage** : Kubernetes, Azure
--**Certification**:Azure AI fundamental
+
+## Certification
+- Microsoft Azure AI Fundamentals (AI-900), score de 884 sur 1000
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/souleymane-soumahoro/)
