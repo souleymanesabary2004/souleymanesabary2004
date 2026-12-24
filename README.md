@@ -36,7 +36,7 @@ Assistant de diagnostic des maladies de la tomate, du maïs et du cacao, de la d
 - **En apprentissage** : Kubernetes, Azure
 
 ## Certification
-- Microsoft Azure AI Fundamentals (AI-900), score de 884 sur 1000
+- Microsoft Azure AI Fundamentals (AI-901), score de 884 sur 1000
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/souleymane-soumahoro/)
