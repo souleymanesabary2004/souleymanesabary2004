@@ -30,7 +30,7 @@ Assistant de diagnostic des maladies de la tomate, du maïs et du cacao, de la d
 
 - **Langages et données** : Python, SQL (MySQL), pandas, PySpark, Parquet (architecture Medallion), JupyterLab & notebook
 - **Apprentissage automatique et profond** : PyTorch, scikit-learn, évaluation rigoureuse, abstention
-- **IA générative** : RAG, recherche hybride, reclassement, LangChain, ChromaDB, LLM locaux (Ollama), APILLM, contrôle des citations
+- **IA générative** : RAG, recherche hybride, reclassement, LangChain, ChromaDB, LLM locaux (Ollama), LLM via API, contrôle des citations
 - **API et interfaces** : FastAPI, Streamlit
 - **MLOps et qualité** : MLflow, Airflow, DVC, Docker, GitHub Actions, pytest, pré-commit, Git
 - **En apprentissage** : Kubernetes, Azure
